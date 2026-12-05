@@ -7,6 +7,11 @@ Qwen3.8-27B on the same machine, same builds, same prompts and same coding-agent
 
 Every number here is a real run on this machine. Nothing is estimated.
 
+![Qwen4 advantage over Qwen3.8-27B per measure](charts/qwen4-vs-qwen38.png)
+
+A one-page visual summary with all charts is in [`report.html`](report.html)
+([view it rendered](https://bluehawana.github.io/qwen4-35b-a3b-m5max-eval/report.html)).
+
 ## Short version
 
 - **Qwen4-35B-A3B decodes at 88 tok/s** at a 512-token prompt and 79 tok/s at 32k. Qwen3.8-27B at
@@ -44,6 +49,8 @@ Prompts are llama.cpp source code cut to a fixed token count, followed by a requ
 it. 256 tokens are generated, thinking off, Unsloth's non-thinking sampling settings. Numbers are
 llama-server's own timings, median of 3 runs. The 131k row is a single run.
 
+![Decode speed on llama.cpp](charts/decode-llamacpp.png)
+
 ### Decode, tokens per second
 
 | Prompt tokens | Qwen4 `UD-Q4_K_XL` | Qwen4 + MTP | Qwen3.8-27B `Q4_K_M` | Qwen3.8-27B + MTP |
@@ -79,6 +86,8 @@ llama-server's own timings, median of 3 runs. The 131k row is a single run.
 Same prompts and sizes, run with mlx-lm (`stream_generate`, thinking off, temp 0.7, top-p 0.8,
 top-k 20). Numbers are mlx-lm's own counters, median of 3 runs; the 131k row is a single run.
 No MTP on this path.
+
+![Qwen4 on llama.cpp, llama.cpp with MTP, and MLX](charts/qwen4-engines.png)
 
 | Prompt tokens | Qwen4 MLX 4-bit decode | Qwen4 prefill | Qwen4 peak memory | Qwen3.8-27B MLX 4-bit decode | Qwen3.8 prefill | Qwen3.8 peak memory |
 |---:|---:|---:|---:|---:|---:|---:|
@@ -119,6 +128,8 @@ runs and 11 to 12 GB after the agent runs (12 GB for Qwen3.8-27B `Q4_K_M`). RSS 
 (`list_files`, `read_file`, `write_file`, `run_tests`) and a project folder, thinking on, Unsloth's
 thinking sampling settings, 65k context, 15 minutes per run. A run passes if the original tests
 pass at the end. Tests run in a sandbox with no network.
+
+![Agent tasks: total time and passes](charts/agent-tasks.png)
 
 | Model | Passed | Hit the time limit | Tool calls per run | Median time per run | Total time | Decode tok/s |
 |---|---:|---:|---:|---:|---:|---:|
@@ -199,6 +210,7 @@ python scripts/bench_mlx.py --repo unsloth/Qwen4-35B-A3B-MLX-4bit --label mlx-4b
 | `scripts/agent_tasks.py` | The 12 tasks with starters, tests and reference solutions |
 | `scripts/agent_eval.py` | Tool-calling agent loop and sandboxed test runner |
 | `scripts/summarize.py` | Builds the tables above from `results/` |
+| `scripts/make_report.py` | Builds `charts/*.png` and `report.html` from `results/` |
 | `logs/` | Per-run agent logs, MLX benchmark output, memory footprint after the agent runs |
 
 ## Credits
