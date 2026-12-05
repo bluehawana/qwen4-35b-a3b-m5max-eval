@@ -38,4 +38,4 @@
 - `hf download` stalled at 7.4 GB and lost all progress on restart. Switched to a resumable
   `curl -C -` loop (`scripts/dl_curl.sh`).
 - One test in `expr-evaluator` banned the string `compile(`, which wrongly failed solutions that
-  used `re.compile`. Removed the ban before the recorded runs.
+  used `re.compile`. Removed the ban.
