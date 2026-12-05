@@ -1,0 +1,2 @@
+loaded 1.9 s 34.01 GB active
+{"target": 131072, "prompt_n": 131110, "prompt_tps": 2891.9, "gen_tps": 60.39, "gen_tps_all": [60.39], "gen_n": [256], "peak_gb": 40.34}

@@ -1,0 +1,65 @@
+{
+ "label": "mlx-4bit",
+ "repo": "../models/mlx-4bit",
+ "mlx": "0.32.5",
+ "mlx_lm": "0.32.3.dev26+g3c5fda5c2",
+ "patched": {
+  "mlx_lm": true,
+  "mlx_vlm": false
+ },
+ "load_s": 2.1,
+ "active_after_load_gb": 34.01,
+ "rows": [
+  {
+   "target": 512,
+   "prompt_n": 550,
+   "prompt_tps": 2655.7,
+   "gen_tps": 74.47,
+   "gen_tps_all": [
+    73.88,
+    74.47,
+    74.48
+   ],
+   "gen_n": [
+    256,
+    256,
+    256
+   ],
+   "peak_gb": 35.02
+  },
+  {
+   "target": 4096,
+   "prompt_n": 4134,
+   "prompt_tps": 3810.3,
+   "gen_tps": 67.98,
+   "gen_tps_all": [
+    68.69,
+    67.98,
+    67.22
+   ],
+   "gen_n": [
+    256,
+    256,
+    256
+   ],
+   "peak_gb": 36.16
+  },
+  {
+   "target": 32768,
+   "prompt_n": 32806,
+   "prompt_tps": 3441.0,
+   "gen_tps": 64.82,
+   "gen_tps_all": [
+    63.77,
+    64.82,
+    65.57
+   ],
+   "gen_n": [
+    256,
+    256,
+    256
+   ],
+   "peak_gb": 37.28
+  }
+ ]
+}

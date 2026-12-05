@@ -1,0 +1,140 @@
+{
+ "label": "q4kxl-base",
+ "cmd": "repos/llama.cpp-qwen4/build/bin/llama-server -m models/UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf --host 127.0.0.1 --port 8089 -c 140000 -np 1 --no-webui --load-mode mmap --lazy-mode on -ot per_layer_token_embd=CPU --reasoning off --temp 0.7 --top-p 0.8 --top-k 20 --min-p 0.0 --presence-penalty 1.5",
+ "rows": [
+  {
+   "target": 512,
+   "prompt_n": 550,
+   "prompt_tps": 1556.5,
+   "gen_tps": 87.92,
+   "gen_tps_all": [
+    87.42,
+    88.1,
+    87.92
+   ],
+   "gen_n": [
+    256,
+    256,
+    256
+   ],
+   "draft": [
+    [
+     null,
+     null
+    ],
+    [
+     null,
+     null
+    ],
+    [
+     null,
+     null
+    ]
+   ],
+   "mem": {
+    "phys_footprint_gb": 4.28,
+    "phys_footprint_peak_gb": 4.28,
+    "rss_gb": 28.66
+   }
+  },
+  {
+   "target": 4096,
+   "prompt_n": 4134,
+   "prompt_tps": 1842.1,
+   "gen_tps": 85.16,
+   "gen_tps_all": [
+    85.19,
+    85.16,
+    82.12
+   ],
+   "gen_n": [
+    256,
+    256,
+    256
+   ],
+   "draft": [
+    [
+     null,
+     null
+    ],
+    [
+     null,
+     null
+    ],
+    [
+     null,
+     null
+    ]
+   ],
+   "mem": {
+    "phys_footprint_gb": 4.28,
+    "phys_footprint_peak_gb": 4.28,
+    "rss_gb": 29.14
+   }
+  },
+  {
+   "target": 32768,
+   "prompt_n": 32806,
+   "prompt_tps": 1602.5,
+   "gen_tps": 78.78,
+   "gen_tps_all": [
+    78.73,
+    81.93,
+    78.78
+   ],
+   "gen_n": [
+    256,
+    256,
+    256
+   ],
+   "draft": [
+    [
+     null,
+     null
+    ],
+    [
+     null,
+     null
+    ],
+    [
+     null,
+     null
+    ]
+   ],
+   "mem": {
+    "phys_footprint_gb": 4.3,
+    "phys_footprint_peak_gb": 4.3,
+    "rss_gb": 30.62
+   }
+  },
+  {
+   "target": 131072,
+   "prompt_n": 131110,
+   "prompt_tps": 1324.8,
+   "gen_tps": 62.1,
+   "gen_tps_all": [
+    62.1
+   ],
+   "gen_n": [
+    256
+   ],
+   "draft": [
+    [
+     null,
+     null
+    ]
+   ],
+   "mem": {
+    "phys_footprint_gb": 4.37,
+    "phys_footprint_peak_gb": 4.37,
+    "rss_gb": 34.17
+   }
+  }
+ ],
+ "load_s": 2.0,
+ "mem_after_load": {
+  "phys_footprint_gb": 3.75,
+  "phys_footprint_peak_gb": 3.75,
+  "rss_gb": 27.91
+ }
+}

@@ -1,0 +1,3 @@
+    phys_footprint: 12 GB
+    phys_footprint_peak: 15 GB
+29084352

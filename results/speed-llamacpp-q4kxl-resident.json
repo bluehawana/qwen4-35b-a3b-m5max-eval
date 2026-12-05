@@ -1,0 +1,117 @@
+{
+ "label": "q4kxl-resident",
+ "cmd": "repos/llama.cpp-qwen4/build/bin/llama-server -m models/UD-Q4_K_XL/Qwen4-35B-A3B-UD-Q4_K_XL-00001-of-00002.gguf --host 127.0.0.1 --port 8089 -c 40000 -np 1 --no-webui --load-mode mmap --lazy-mode off --reasoning off --temp 0.7 --top-p 0.8 --top-k 20 --min-p 0.0 --presence-penalty 1.5",
+ "rows": [
+  {
+   "target": 512,
+   "prompt_n": 550,
+   "prompt_tps": 1495.4,
+   "gen_tps": 81.67,
+   "gen_tps_all": [
+    83.98,
+    81.67,
+    75.24
+   ],
+   "gen_n": [
+    256,
+    256,
+    256
+   ],
+   "draft": [
+    [
+     null,
+     null
+    ],
+    [
+     null,
+     null
+    ],
+    [
+     null,
+     null
+    ]
+   ],
+   "mem": {
+    "phys_footprint_gb": 1.85,
+    "phys_footprint_peak_gb": 1.85,
+    "rss_gb": 37.21
+   }
+  },
+  {
+   "target": 4096,
+   "prompt_n": 4134,
+   "prompt_tps": 1353.1,
+   "gen_tps": 76.06,
+   "gen_tps_all": [
+    76.06,
+    76.44,
+    75.53
+   ],
+   "gen_n": [
+    256,
+    256,
+    256
+   ],
+   "draft": [
+    [
+     null,
+     null
+    ],
+    [
+     null,
+     null
+    ],
+    [
+     null,
+     null
+    ]
+   ],
+   "mem": {
+    "phys_footprint_gb": 1.85,
+    "phys_footprint_peak_gb": 1.85,
+    "rss_gb": 37.21
+   }
+  },
+  {
+   "target": 32768,
+   "prompt_n": 32806,
+   "prompt_tps": 1373.3,
+   "gen_tps": 72.36,
+   "gen_tps_all": [
+    72.27,
+    72.42,
+    72.36
+   ],
+   "gen_n": [
+    256,
+    256,
+    256
+   ],
+   "draft": [
+    [
+     null,
+     null
+    ],
+    [
+     null,
+     null
+    ],
+    [
+     null,
+     null
+    ]
+   ],
+   "mem": {
+    "phys_footprint_gb": 1.8,
+    "phys_footprint_peak_gb": 1.87,
+    "rss_gb": 37.17
+   }
+  }
+ ],
+ "load_s": 2.5,
+ "mem_after_load": {
+  "phys_footprint_gb": 1.32,
+  "phys_footprint_peak_gb": 1.32,
+  "rss_gb": 36.67
+ }
+}

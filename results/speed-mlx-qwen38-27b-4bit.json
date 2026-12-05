@@ -1,0 +1,65 @@
+{
+ "label": "mlx-qwen38-27b-4bit",
+ "repo": "mlx-community/Qwen3.8-27B-4bit",
+ "mlx": "0.32.5",
+ "mlx_lm": "0.32.3.dev26+g3c5fda5c2",
+ "patched": {
+  "mlx_lm": true,
+  "mlx_vlm": false
+ },
+ "load_s": 1.7,
+ "active_after_load_gb": 15.13,
+ "rows": [
+  {
+   "target": 512,
+   "prompt_n": 539,
+   "prompt_tps": 654.9,
+   "gen_tps": 31.83,
+   "gen_tps_all": [
+    31.83,
+    31.97,
+    31.04
+   ],
+   "gen_n": [
+    256,
+    256,
+    256
+   ],
+   "peak_gb": 16.44
+  },
+  {
+   "target": 4096,
+   "prompt_n": 4123,
+   "prompt_tps": 650.6,
+   "gen_tps": 29.82,
+   "gen_tps_all": [
+    30.98,
+    29.65,
+    29.82
+   ],
+   "gen_n": [
+    256,
+    256,
+    256
+   ],
+   "peak_gb": 18.26
+  },
+  {
+   "target": 32768,
+   "prompt_n": 32795,
+   "prompt_tps": 650.6,
+   "gen_tps": 24.81,
+   "gen_tps_all": [
+    25.63,
+    24.81,
+    24.53
+   ],
+   "gen_n": [
+    256,
+    256,
+    256
+   ],
+   "peak_gb": 20.14
+  }
+ ]
+}
