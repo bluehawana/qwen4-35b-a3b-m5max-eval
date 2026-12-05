@@ -1,6 +1,7 @@
 # Qwen4-35B-A3B on a MacBook Pro M5 Max (128 GB): day-one numbers, against Qwen3.8-27B
 
-Qwen4-35B-A3B was released on 2026-12-04. These are measurements from the same day on one laptop:
+Qwen4-35B-A3B was released on 2026-12-04. These are measurements from the day of release (llama.cpp)
+and the morning after (MLX), on one laptop:
 Unsloth's `UD-Q4_K_XL` GGUF on llama.cpp and Unsloth's MLX 4-bit quant on mlx-lm, compared with
 Qwen3.8-27B on the same machine, same builds, same prompts and same coding-agent tasks.
 
