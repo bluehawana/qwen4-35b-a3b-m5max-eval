@@ -9,8 +9,9 @@ Every number here is a real run on this machine. Nothing is estimated.
 
 ![Qwen4 advantage over Qwen3.8-27B per measure](charts/qwen4-vs-qwen38.png)
 
-A one-page visual summary with all charts is in [`report.html`](report.html)
-([view it rendered](https://bluehawana.github.io/qwen4-35b-a3b-m5max-eval/report.html)).
+A one-page visual summary is in [`report.html`](report.html), and the charts alone in
+[`charts/qwen4-m5max-charts.pdf`](charts/qwen4-m5max-charts.pdf)
+([view it rendered](https://htmlpreview.github.io/?https://github.com/bluehawana/qwen4-35b-a3b-m5max-eval/blob/main/report.html)).
 
 ## Short version
 
