@@ -10,6 +10,10 @@
   at 512 / 4k / 32k / 131k prompt tokens, which matches Unsloth's published 75 and 69.
 - Published the results: this repo, the Hugging Face dataset of the same name, and a LinkedIn post.
 - Added `scripts/make_report.py`, four charts, `charts/qwen4-m5max-charts.pdf` and `report.html`.
+- Pelican test: asked Qwen4 (`UD-Q4_K_XL`, llama.cpp, thinking on) for a canvas animation of a pelican
+  riding a bicycle. Four requests, all code written by the model: first version in 67.9 s (5,802 output
+  tokens, 86.7 tok/s), then three fixes of 59 to 82 s each at 79 to 87 tok/s. Files are in `pelican/`,
+  prompts in `scripts/pelican*.py`.
 
 **Went wrong**
 - The first overnight MLX download never started. The shell loop read into a variable named
@@ -18,11 +22,16 @@
 - GitHub Pages was switched on to host `report.html` and switched off again: the account's custom
   domain does not serve project pages. The README links through htmlpreview.github.io instead.
 - The first LinkedIn post was text only. It was replaced by one with the charts PDF attached.
+- Pelican: the first version had no saddle. Asked to add one, Qwen4 drew it but painted the pelican's
+  body over it, so it could not be seen; a second request fixed that. Both legs were also painted in
+  front of the bicycle until a fourth request moved the far leg behind it.
 
 **Still open**
 - Agent tasks and MTP on the MLX path are not measured.
 - The 12-task suite is too easy to rank Qwen4 against Qwen3.8 on quality (48/48 against 45/48).
 - Strata is untested: its main branch cannot run Qwen4-35B-A3B yet.
+- Pelican: only still frames were checked (headless Chrome), not the motion. The wing is still a
+  straight grey bar to the handlebar.
 
 ## 2026-12-04
 
